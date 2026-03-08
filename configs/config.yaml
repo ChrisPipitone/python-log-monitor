@@ -1,0 +1,16 @@
+logs:
+  - /var/log/app.log
+  - /var/log/nginx/error.log
+
+patterns:
+  - name: error
+    regex: "ERROR"
+    severity: high
+
+  - name: warning
+    regex: "WARNING"
+    severity: medium
+
+  - name: timeout
+    regex: "timeout"
+    severity: medium
