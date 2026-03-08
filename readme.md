@@ -330,19 +330,6 @@ This script writes random log messages so the monitor can detect patterns.
 
 ---
 
-### Milestone 6 — Advanced Features
-
-Optional improvements:
-
-- multi-file concurrency
-- alert rate limiting
-- Slack notifications
-- persistent metrics (SQLite)
-- web dashboard
-- Prometheus metrics endpoint
-
----
-
 # Future Enhancements
 
 - Log rotation support
